@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Comparación de Cifrado César y AES</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header>
+    <h2>Comparación de Cifrado César y AES</h2>
+  </header>
+
+  <main>
+    <h1>Comparación en tiempo real</h1>
+
+    <!-- Mensaje -->
+    <label for="mensaje">Mensaje</label>
+    <div class="mensaje-input">
+      <textarea id="mensaje" rows="4" placeholder="Escribe tu mensaje original o cifrado..."></textarea>
+      <div class="mensaje-actions">
+        <button id="btn-pegar" type="button">Pegar</button>
+        <button id="btn-limpiar" type="button">Limpiar</button>
+      </div>
+    </div>
+
+    <!-- Parámetros -->
+    <div class="row">
+      <div>
+        <label for="desplazamiento">Desplazamiento César (1–27)</label>
+        <input type="number" id="desplazamiento" value="3" min="1" max="27" />
+      </div>
+      <div>
+        <label for="clave">Clave AES</label>
+        <input type="text" id="clave" placeholder="Escribe una clave para cifrar/descifrar" />
+      </div>
+    </div>
+
+    <!-- Botones -->
+    <div class="actions">
+      <button id="btn-cifrar">Cifrar ambos</button>
+      <button id="btn-descifrar">Descifrar ambos</button>
+    </div>
+
+    <!-- Resultados -->
+    <div class="comparison">
+      <div>
+        <label>Resultado César</label>
+        <div style="display: flex; gap: .5rem;">
+          <div id="res-cesar" class="result-box" style="flex: 1;"></div>
+          <button id="btn-copiar-cesar" type="button">Copiar</button>
+        </div>
+      </div>
+      <div>
+        <label>Resultado AES</label>
+        <div style="display: flex; gap: .5rem;">
+          <div id="res-aes" class="result-box" style="flex: 1;"></div>
+          <button id="btn-copiar-aes" type="button">Copiar</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Tabla comparativa -->
+    <label class="table-title">Comparación de resultados</label>
+    <table>
+      <thead>
+        <tr>
+          <th>Método</th>
+          <th>Longitud del texto cifrado</th>
+          <th>Nivel de seguridad</th>
+        </tr>
+      </thead>
+      <tbody id="tabla-comparacion">
+        <!-- Se llena con JS -->
+      </tbody>
+    </table>
+  </main>
+
+  <footer>
+    Proyecto académico – Seguridad en Tecnologías de la Información
+  </footer>
+
+  <!-- Librería AES -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/crypto-js/4.2.0/crypto-js.min.js"
+    crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+
+  <!-- Script principal -->
+  <script src="app.js"></script>
+</body>
+</html>

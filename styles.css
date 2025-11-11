@@ -1,0 +1,193 @@
+body {
+  font-family: Arial, sans-serif;
+  background: #f3f4f6;
+  margin: 0;
+}
+
+header {
+  background: #1e40af;
+  color: #fff;
+  padding: 1rem;
+  text-align: center;
+}
+
+main {
+  max-width: 900px;
+  margin: 2rem auto;
+  background: #fff;
+  padding: 2rem;
+  border-radius: 12px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, .08);
+}
+
+h1 {
+  text-align: center;
+  color: #1e3a8a;
+  margin-top: 0;
+}
+
+label {
+  display: block;
+  font-weight: bold;
+  margin-top: 1rem;
+}
+
+textarea,
+input {
+  width: 100%;
+  padding: .5rem;
+  margin-top: .35rem;
+  border: 1px solid #d1d5db;
+  border-radius: 6px;
+  box-sizing: border-box;
+}
+
+.row {
+  display: flex;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+.row > div {
+  flex: 1 1 200px;
+}
+
+button {
+  margin-top: 1rem;
+  padding: .6rem 1.3rem;
+  border: none;
+  border-radius: 6px;
+  color: #fff;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background 0.3s, transform 0.1s;
+}
+
+button:hover {
+  transform: scale(1.03);
+}
+
+#btn-cifrar {
+  background: #2563eb;
+}
+
+#btn-cifrar:hover {
+  background: #1d4ed8;
+}
+
+#btn-descifrar {
+  background: #6b7280;
+  margin-left: .5rem;
+}
+
+#btn-descifrar:hover {
+  background: #4b5563;
+}
+
+/* --- Botones de copiar y pegar --- */
+#btn-pegar,
+#btn-copiar-cesar,
+#btn-copiar-aes {
+  background: #10b981; /* verde */
+  color: #fff;
+  font-size: 0.9rem;
+  padding: .5rem 1rem;
+  margin-top: 0;
+}
+
+#btn-pegar:hover,
+#btn-copiar-cesar:hover,
+#btn-copiar-aes:hover {
+  background: #059669;
+}
+
+/* --- boton Limpiar --- */
+#btn-limpiar {
+  background: #ef4444; /* rojo */
+  color: #fff;
+  font-size: 0.9rem;
+  padding: .5rem 1rem;
+  margin-top: 0;
+}
+
+#btn-limpiar:hover {
+  background: #dc2626;
+}
+
+/* --- Contenedor de resultados --- */
+.comparison {
+  display: flex;
+  gap: 1rem;
+  flex-wrap: wrap;
+  margin-top: 1.5rem;
+}
+
+.comparison > div {
+  flex: 1 1 45%;
+}
+
+.result-box {
+  background: #f9fafb;
+  border: 1px solid #e5e7eb;
+  border-radius: 6px;
+  min-height: 80px;
+  padding: 1rem;
+  white-space: pre-wrap;
+  overflow-wrap: break-word;
+  font-family: Consolas, monospace;
+}
+
+/* --- Tabla --- */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 1.5rem;
+}
+
+th,
+td {
+  border: 1px solid #e5e7eb;
+  padding: .5rem;
+  text-align: center;
+}
+
+th {
+  background: #1e3a8a;
+  color: #fff;
+}
+
+footer {
+  text-align: center;
+  padding: 1rem;
+  color: #6b7280;
+}
+
+/* --- Ajustes visuales para los pares botón + caja --- */
+.comparison div > div {
+  display: flex;
+  align-items: stretch;
+  gap: .5rem;
+}
+
+.comparison button {
+  flex-shrink: 0;
+  white-space: nowrap;
+}
+
+/* --- Contenedor del textarea con los botones Pegar y Limpiar --- */
+.mensaje-input {
+  display: flex;
+  gap: .5rem;
+  align-items: flex-start;
+}
+
+.mensaje-input textarea {
+  flex: 1;
+  resize: vertical;
+}
+
+.mensaje-actions {
+  display: flex;
+  flex-direction: column;
+  gap: .4rem;
+}
